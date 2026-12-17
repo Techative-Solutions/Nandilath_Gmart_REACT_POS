@@ -31,5 +31,5 @@ export default async function NewTransactionPage({
 }) {
   const { kind } = await params;
   if (!isEntryKind(kind)) notFound();
-  return <TransactionPage kind={kind} mode="create" />;
+  return <TransactionPage key={kind} kind={kind} mode="create" />;
 }
